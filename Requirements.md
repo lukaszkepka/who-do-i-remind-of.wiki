@@ -5,8 +5,8 @@ User scenarios :
 * User types his name 
 * User selects face database 
 * Best match is shown on website 
-* * The best result is shown 
-* * Top 10 most similar faces table is shown ‘on demand’ 
+** The best result is shown 
+** Top 10 most similar faces table is shown ‘on demand’ 
 
 2. History browsing 
 
